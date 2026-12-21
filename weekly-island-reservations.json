@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "weeks": {
+    "map-2026-W47": {
+      "Temperate": 0
+    },
+    "map-2026-W48": {
+      "Boreal": 0
+    },
+    "map-2026-W49": {
+      "Jungle": 0
+    },
+    "map-2026-W50": {
+      "MixedForest": 0
+    },
+    "map-2026-W51": {
+      "Temperate": 1
+    }
+  }
+}
